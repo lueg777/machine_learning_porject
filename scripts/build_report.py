@@ -315,6 +315,8 @@ def add_table(doc, caption_text, headers, rows, widths, font_size=8.5, left_cols
     table.autofit = False
     set_table_borders(table)
     set_table_width(table, sum(widths))
+    for col, width in zip(table.columns, widths):
+        col.width = Cm(width)
 
     header_cells = table.rows[0].cells
     trpr = table.rows[0]._tr.get_or_add_trPr()
@@ -922,7 +924,7 @@ def build_method(doc):
             ["LightGBM", "num_leaves {15, 31} × lr {0.05, 0.1} × scale_pos_weight {1, 4}", "num_leaves=15，lr=0.05，scale_pos_weight=1", "0.628 ± 0.004", "40.5 s"],
             ["HistGradientBoosting", "lr {0.05, 0.1} × leaves {15, 31} × l2 {0, 1} × class_weight {None, balanced}", "lr=0.05，leaves=15，l2=1，class_weight=None", "0.626 ± 0.009", "195.1 s"],
         ],
-        [2.5, 6.0, 4.4, 2.1, 1.4],
+        [3.6, 5.1, 4.2, 2.1, 1.4],
         font_size=8.2,
         left_cols=(1, 2),
     )

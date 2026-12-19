@@ -94,7 +94,9 @@
 │  ├─ stage1_eda.py             # 数据审计与 EDA 图
 │  ├─ stage2_train.py           # 交叉验证、训练、预测
 │  └─ stage3_analysis.py        # 校准、决策、保形、公平、鲁棒、解释、消融
-├─ scripts/download_data.py     # 下载 UCI 数据（可离线）
+├─ scripts/
+│  ├─ download_data.py          # 下载 UCI 数据（可离线）
+│  └─ build_report.py           # 从 results 生成完整中文报告
 ├─ tests/                       # 11 个单元测试
 ├─ results/
 │  ├─ tables/                   # 全部指标、校准、决策、公平、漂移、消融表
@@ -122,6 +124,9 @@ python -m src.stage1_eda
 python -m src.stage2_train
 python -m src.stage3_analysis
 python -m unittest discover -s tests -v
+
+# 可选：重新排版报告（需要 python-docx）
+python scripts/build_report.py
 ```
 
 Windows 沙箱或受限环境如遇 joblib 创建命名管道失败，可先设置 `OMP_NUM_THREADS=1`、`OPENBLAS_NUM_THREADS=1`、`MKL_NUM_THREADS=1`；本仓库的模型配置统一使用 `n_jobs=1`，避免依赖多进程池。
