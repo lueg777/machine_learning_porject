@@ -1,0 +1,62 @@
+{
+  "n_rows": 45211,
+  "n_columns": 17,
+  "feature_columns": 16,
+  "target": {
+    "name": "y",
+    "positive": 5289,
+    "negative": 39922,
+    "positive_rate": 0.11698480458295547,
+    "imbalance_ratio_neg_to_pos": 7.548118737001324
+  },
+  "missing_cells": 0,
+  "exact_duplicate_rows": 0,
+  "temporal_span": "May 2008 - November 2010 (ordered by date)",
+  "splits": {
+    "dev": {
+      "n": 28935,
+      "positive": 1441,
+      "positive_rate": 0.04980127872818386,
+      "first_month": "may",
+      "last_month": "feb",
+      "first_year": 2008,
+      "last_year": 2009
+    },
+    "cal": {
+      "n": 7233,
+      "positive": 992,
+      "positive_rate": 0.13714917738144616,
+      "first_month": "feb",
+      "last_month": "may",
+      "first_year": 2009,
+      "last_year": 2009
+    },
+    "test": {
+      "n": 9043,
+      "positive": 2856,
+      "positive_rate": 0.31582439455932765,
+      "first_month": "may",
+      "last_month": "nov",
+      "first_year": 2009,
+      "last_year": 2010
+    }
+  },
+  "year_segments": {
+    "2008": {
+      "n": 27729,
+      "positive": 1401,
+      "positive_rate": 0.05052472141079736
+    },
+    "2009": {
+      "n": 14862,
+      "positive": 2536,
+      "positive_rate": 0.17063652267527923
+    },
+    "2010": {
+      "n": 2620,
+      "positive": 1352,
+      "positive_rate": 0.516030534351145
+    }
+  },
+  "random_seed": 42
+}

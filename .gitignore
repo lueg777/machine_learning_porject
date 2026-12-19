@@ -1,0 +1,21 @@
+# Local dependency bundle (offline sandbox workaround)
+.deps/
+.venv/
+venv/
+.tmp/
+.dsh-office*/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Fitted model binaries are reproducible via stage2_train.py
+results/models/
+*.joblib
+
+# Logs and local private records
+*.log
+memory/
+.agent-records/
+github_token.txt
+*.tmp
